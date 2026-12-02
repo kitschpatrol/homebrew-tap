@@ -1,8 +1,8 @@
 class Pixex < Formula
   desc "Pixelmator Export"
   homepage "https://github.com/kitschpatrol/pixex"
-  url "https://registry.npmjs.org/pixex/-/pixex-0.2.2.tgz"
-  sha256 "398f0bf174d456c0bb9c13ddca086a9494c1499ac54adeb32b245fcb976ba951"
+  url "https://registry.npmjs.org/pixex/-/pixex-0.2.3.tgz"
+  sha256 "39a731e91a25518989d42e2361c206f9a997e831a5f9a1370c3761ba78344ab4"
   license "MIT"
 
   depends_on :macos
