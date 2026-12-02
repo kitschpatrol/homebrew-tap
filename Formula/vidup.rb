@@ -1,8 +1,8 @@
 class Vidup < Formula
   desc "Synchronize a local directory of video files to remote streaming services"
   homepage "https://github.com/kitschpatrol/vidup"
-  url "https://registry.npmjs.org/vidup/-/vidup-1.0.21.tgz"
-  sha256 "bb54f9b9e5379e095a4585816ff2e15ba5e6ab4deeca03dced8b6d429f94dc19"
+  url "https://registry.npmjs.org/vidup/-/vidup-1.0.22.tgz"
+  sha256 "f8116a01c5283d51110c9f7f5ce7ee0051615fbc39454ad70c3eb81d3f1dae35"
   license "MIT"
 
   depends_on "node"
