@@ -142,6 +142,10 @@
 	"formula/chagent": {
 		"type": "first-party"
 	},
+	"formula/cloudflare-cli": {
+		"type": "third-party",
+		"displayName": "Cloudflare CLI"
+	},
 	"formula/es-check-min": {
 		"type": "first-party",
 		"displayName": "ES Check Min"

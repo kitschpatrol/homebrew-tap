@@ -23,7 +23,7 @@
 
 ## Overview
 
-This is a collection of <!-- package-count -->58<!-- /package-count --> [Homebrew](https://brew.sh/) package definitions.
+This is a collection of <!-- package-count -->59<!-- /package-count --> [Homebrew](https://brew.sh/) package definitions.
 
 I maintain this tap for situations where:
 
@@ -117,6 +117,7 @@ For help, see `brew help`, `man brew` or check [Homebrew's documentation](https:
 | [Brew-file](https://github.com/rcmdnk/homebrew-file/)                | Brewfile manager for Homebrew                                                                                                                | [brew-file-mirror](Formula/brew-file-mirror.rb) | Mirror      |
 | [Brewpub](https://github.com/kitschpatrol/brewpub)                   | Publish and update Homebrew formula to your custom tap<br>(Also on [npm](https://www.npmjs.com/package/brewpub))                             | [brewpub](Formula/brewpub.rb)                   | First Party |
 | [Chagent](https://github.com/kitschpatrol/chagent)                   | Generate and update changelogs from Git history with Codex or Claude<br>(Also on [npm](https://www.npmjs.com/package/@kitschpatrol/chagent)) | [chagent](Formula/chagent.rb)                   | First Party |
+| [Cloudflare CLI](https://developers.cloudflare.com/cf/)              | Deploy Workers and manage Cloudflare resources<br>(Also on [npm](https://www.npmjs.com/package/cf))                                          | [cloudflare-cli](Formula/cloudflare-cli.rb)     | Third Party |
 | [ES Check Min](https://github.com/kitschpatrol/es-check-min)         | Find the minimum compatible ECMAScript version of a JavaScript file<br>(Also on [npm](https://www.npmjs.com/package/es-check-min))           | [es-check-min](Formula/es-check-min.rb)         | First Party |
 | [Itson](https://github.com/kitschpatrol/itson)                       | Configuration-driven management of long-running interactive applications<br>(Also on [npm](https://www.npmjs.com/package/itson))             | [itson](Formula/itson.rb)                       | First Party |
 | [MDAT](https://github.com/kitschpatrol/mdat)                         | Turn comments into content in Markdown files<br>(Also on [npm](https://www.npmjs.com/package/mdat))                                          | [mdat](Formula/mdat.rb)                         | First Party |
