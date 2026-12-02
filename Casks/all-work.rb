@@ -1,6 +1,6 @@
 cask "all-work" do
-  version "1.3.0"
-  sha256 "daa774a95088f5a750193e08038a000491711741f5fb82d32678758a0a057f59"
+  version "1.4.0"
+  sha256 "736ff7b4a0fab598102f046eda7d88184e0e04d2f29025b22e610b8aa2077e5e"
 
   url "https://github.com/kitschpatrol/all-work/releases/download/v#{version}/all-work_#{version}-mac-arm64.zip"
   name "All Work"
