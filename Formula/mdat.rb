@@ -1,8 +1,8 @@
 class Mdat < Formula
   desc "Turn comments into content in Markdown files"
   homepage "https://github.com/kitschpatrol/mdat"
-  url "https://registry.npmjs.org/mdat/-/mdat-3.7.0.tgz"
-  sha256 "3bfac60c6184c4187078ca3e69aec8617467c63b7d71d7fd2b03f1fc9034fa1d"
+  url "https://registry.npmjs.org/mdat/-/mdat-3.8.0.tgz"
+  sha256 "2964587727bff02c3050bfb4d92d46db14edf8edb047a28423f378b9b0217710"
   license "MIT"
 
   depends_on "node"
