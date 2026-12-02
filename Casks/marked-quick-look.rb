@@ -1,6 +1,6 @@
 cask "marked-quick-look" do
-  version "1.0.30,55"
-  sha256 "4a97ae15845349f1af8aea7c782e01bcb96e4bf9425ec4db18bd625b48788dd8"
+  version "1.0.31,56"
+  sha256 "34ac9a7f417a04c413444d5dfaae465ab1e577ea4247a964ca92005bda59445d"
 
   url "https://updates.markedapp.com/updates/MarkedQuickLook%20#{version.csv.first}-#{version.csv.second}.zip"
   name "Marked Quick Look"
