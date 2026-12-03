@@ -4,5 +4,5 @@ export default cspellConfig({
 	ignoreRegExpList: [
 		'  version ".+', // Ignore version strings in Ruby files
 	],
-	words: ['ecterm', 'emmmm', 'rlkey', 'servicedir', 'testpath', 'tibs', 'wpdos'],
+	words: ['cloudfoundry', 'ecterm', 'emmmm', 'rlkey', 'servicedir', 'testpath', 'tibs', 'wpdos'],
 })
