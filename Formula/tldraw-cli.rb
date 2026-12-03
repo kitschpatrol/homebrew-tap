@@ -1,8 +1,8 @@
 class TldrawCli < Formula
   desc "Exporting tldraw sketches to PNG or SVG images"
   homepage "https://github.com/kitschpatrol/tldraw-cli"
-  url "https://registry.npmjs.org/@kitschpatrol/tldraw-cli/-/tldraw-cli-6.1.2.tgz"
-  sha256 "bab419a14e5f6636009b5de5e205b06a071444b16f5c0fa579457b6bcb29f105"
+  url "https://registry.npmjs.org/@kitschpatrol/tldraw-cli/-/tldraw-cli-6.1.3.tgz"
+  sha256 "e5e2930657bb172b8513996cdcd71bdb87c17ce86b2976f844c750bfa510168d"
   license "MIT"
 
   depends_on "node"
