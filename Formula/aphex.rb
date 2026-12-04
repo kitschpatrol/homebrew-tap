@@ -1,8 +1,8 @@
 class Aphex < Formula
   desc "Apple Photos Export"
   homepage "https://github.com/kitschpatrol/aphex"
-  url "https://registry.npmjs.org/@kitschpatrol/aphex/-/aphex-0.2.0.tgz"
-  sha256 "453f6a953af7ab5ee36ef4f21393afa5174040db00a4e1f40c057ce7e2d76a78"
+  url "https://registry.npmjs.org/@kitschpatrol/aphex/-/aphex-0.3.0.tgz"
+  sha256 "fba6b65bbb6c1960e369128f6d61203dfcdb00101687bbdf43638323f0ff6a28"
   license "MIT"
 
   depends_on arch: :arm64
