@@ -1,6 +1,6 @@
 cask "deskmat" do
-  version "1.3.6"
-  sha256 "919a059a3caf8b2fe672cfcc9614fe4043fcb7184e9688b3f062d59a548fd368"
+  version "1.3.7"
+  sha256 "01e6ba6933b2c6c3f22e1fe6cbf6480bec80e7936788fc92066f56d37fd225d3"
 
   # Version at end of the url works around Homebrew's
   # insistence on skipping checksums on unversioned URLs.
