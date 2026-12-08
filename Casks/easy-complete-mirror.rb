@@ -1,7 +1,7 @@
 # Source: https://github.com/chen86860/homebrew-tap/blob/main/Casks/easy-complete.rb
 cask "easy-complete-mirror" do
-  version "2.10.0"
-  sha256 "ef048c6c167845abcc2341a67255dd3dcfe85f3b93ec4f416a51ebdb9f3202ee"
+  version "2.11.0"
+  sha256 "fce021fdb845cb81c34b09489222c37cf2c752a3becf35e78534e4194af40a91"
 
   url "https://github.com/chen86860/easy-complete/releases/download/v#{version}/Easy-Complete-arm64.dmg"
   name "Easy Complete"
