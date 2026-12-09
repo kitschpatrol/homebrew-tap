@@ -1,8 +1,8 @@
 class CloudflareCli < Formula
   desc "Deploy Workers and manage Cloudflare resources"
   homepage "https://developers.cloudflare.com/cf/"
-  url "https://registry.npmjs.org/cf/-/cf-1.0.0-rc.7.tgz"
-  sha256 "c052b64b907bc9c9de7fb7a8601da66be0ced6d7013a506473b74a0bd5ef59f5"
+  url "https://registry.npmjs.org/cf/-/cf-1.0.0.tgz"
+  sha256 "05ec9bdfff58e45071ad28f0687f98b20b6b10be8f086b12bcf5b093121372c7"
   license any_of: ["MIT", "Apache-2.0"]
 
   # Cloudflare publishes release candidates under npm's latest tag.
