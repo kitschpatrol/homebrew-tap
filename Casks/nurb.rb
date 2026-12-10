@@ -1,9 +1,9 @@
 cask "nurb" do
   arch intel: "-intel"
 
-  version "1.27.0"
-  sha256 arm:   "77e292208e01d513ab8fe9861eabe64eb6ac33705e2eae0072c93a7392be464f",
-         intel: "a1aa6883e0e60b78362425f9b4380f2234dac948b44b4d8351ca773a37eaab56"
+  version "1.31.0"
+  sha256 arm:   "8582b1a83d941b2bd9f6b2570a06704f4db386bfe011fa07c514b7b9c07f7baa",
+         intel: "0d9afce2e8ace2b665ffc1229235e839d59b2c39a8a935579b1bcf2420321085"
 
   url "https://github.com/Shpigford/nurb/releases/download/v#{version}/nurb#{arch}.dmg"
   name "nurb"
