@@ -1,8 +1,8 @@
 class Tsx < Formula
   desc "Node.js enhanced with esbuild to run TypeScript and ESM files"
   homepage "https://tsx.hirok.io"
-  url "https://registry.npmjs.org/tsx/-/tsx-4.23.15.tgz"
-  sha256 "60eeb6697e987b40ea1944061f186c2314b8381fd6da4dc1bdbe75e0744a9f78"
+  url "https://registry.npmjs.org/tsx/-/tsx-4.23.16.tgz"
+  sha256 "0df1158e9d18dad2bb9c33948309287dc84187e18f1081e2e3c45ebb93bbdfcc"
   license "MIT"
 
   depends_on "node"
