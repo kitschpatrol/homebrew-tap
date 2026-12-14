@@ -1,7 +1,7 @@
 # Source: https://github.com/anomalyco/homebrew-tap/blob/HEAD/Casks/hex.rb
 cask "hex-mirror" do
-  version "3.8.0,1b3f3ee5c7bd36498e3f2195bdb74e36e9b9b320ac840dae6f21b3d7dbcd4a18"
-  sha256 "1b3f3ee5c7bd36498e3f2195bdb74e36e9b9b320ac840dae6f21b3d7dbcd4a18"
+  version "3.8.1,6241d7bba6169257c976c7f01a5d292b45a529664a6d2d20321d8548ac62e27d"
+  sha256 "6241d7bba6169257c976c7f01a5d292b45a529664a6d2d20321d8548ac62e27d"
 
   url "https://anoma.ly/release/hex/files/#{version.csv.second}/Hex.dmg"
   name "Hex"
