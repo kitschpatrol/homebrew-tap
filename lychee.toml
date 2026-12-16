@@ -4,4 +4,9 @@ exclude = [
 	# Homepage from the upstream hashicorp/tap formula that terraform-mirror syncs from,
 	# redirects to https://developer.hashicorp.com/terraform
 	'^https://www\.terraform\.io/$',
+	# Homepages of the marked-quick-look, quick-look-doctor and permute3148 casks.
+	# These hosts block repeated automated requests, so link checks time out when
+	# several bump PRs open at once.
+	'^https://markedapp\.com/',
+	'^https://software\.charliemonroe\.net/',
 ]
