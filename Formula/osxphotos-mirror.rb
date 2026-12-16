@@ -28,6 +28,13 @@ class OsxphotosMirror < Formula
     system libexec/"bin/python", "-m", "pip", "install", "--upgrade", "pip", "setuptools", "wheel"
     system libexec/"bin/python", "-m", "pip", "install", buildpath.to_s
 
+    # osxphotos bundles libdisclaim for each architecture but loads it only when
+    # running from a PyInstaller or pyapp bundle, never from this virtualenv.
+    # Drop the non-native copy so the keg holds no foreign-architecture binaries.
+    libexec.glob("lib/python*/site-packages/osxphotos/lib/libdisclaim_*.dylib").each do |dylib|
+      rm dylib if dylib.basename.to_s != "libdisclaim_#{Hardware::CPU.arch}.dylib"
+    end
+
     bin.install_symlink libexec/"bin/osxphotos"
   end
 
