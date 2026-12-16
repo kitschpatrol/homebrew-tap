@@ -4,8 +4,8 @@ class OsxphotosMirror < Formula
 
   desc "Export photos from Apple Photos app and query the Photos database"
   homepage "https://github.com/RhetTbull/osxphotos"
-  url "https://files.pythonhosted.org/packages/37/24/f1df22cee33127de0e5b51cafb8a9cdaba0deeeb8d99c905341740201d0a/osxphotos-0.78.1.tar.gz"
-  sha256 "726164b29cafc971aa72b7076d82c6155032cdfc44f4451130d22b334e90733f"
+  url "https://files.pythonhosted.org/packages/84/fb/b78c556b871c39dc7f4602f8642af4773352629522c66a514d5b6f62a783/osxphotos-0.78.3.tar.gz"
+  sha256 "26d44e383b6755950b1854a5cac528c71937f340e8e779c740d4bd78d9782026"
   license "MIT"
 
   livecheck do
