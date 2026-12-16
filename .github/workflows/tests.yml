@@ -53,6 +53,8 @@ jobs:
       # test-bot resolves every `conflicts_with` formula before installing and
       # fails when a cross-tap conflict's tap is missing or untrusted. Formula
       # mirrors conflict with their upstream formulae, so tap those upstreams.
+      # A broken upstream tap only blocks its own mirror, so warn and carry on
+      # rather than failing every other package's tests.
       - name: Tap the formula mirrors' upstream taps
         if: github.event_name == 'pull_request'
         run: |
@@ -61,7 +63,9 @@ jobs:
             "$(brew --repository kitschpatrol/tap)/tap_metadata.json" | sort --unique)"
           for tap in $upstream_taps; do
             brew trust --taps "$tap"
-            brew tap "$tap"
+            if ! brew tap "$tap"; then
+              echo "::warning::Could not tap $tap, so its mirror cannot be tested."
+            fi
           done
 
       - run: brew test-bot --only-formulae
