@@ -42,6 +42,7 @@ test('OSXPhotos sync retains new PyPI hashes and Python dependencies', async () 
 		{
 			checksum: sourceChecksum.exec(actual)?.[0],
 			classRenamed: actual.includes('class OsxphotosMirror < Formula'),
+			nativeDisclaimOnly: actual.includes('"libdisclaim_#{Hardware::CPU.arch}.dylib"'),
 			python: actual.includes('depends_on "python@3.15"'),
 			test: actual.includes('#{bin}/osxphotos --version'),
 			upstreamConflict: actual.includes('conflicts_with "rhettbull/osxphotos/osxphotos"'),
@@ -50,6 +51,7 @@ test('OSXPhotos sync retains new PyPI hashes and Python dependencies', async () 
 		{
 			checksum: sourceChecksum.exec(upstream)?.[0],
 			classRenamed: true,
+			nativeDisclaimOnly: true,
 			python: true,
 			test: true,
 			upstreamConflict: true,
