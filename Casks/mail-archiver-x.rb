@@ -1,6 +1,6 @@
 cask "mail-archiver-x" do
-  version "8.2.5"
-  sha256 "30faf7ea09a92673433c1c6aaed5cce46efaf2e2c1f58d2a40d935fbaf9b1e02"
+  version "8.3.0"
+  sha256 "0cddf73440be5712ea08a5d69d7dfdac12a5352a747103c29a884ee3462e460e"
 
   url "https://mailarchiver.b-cdn.net/MailArchiverX#{version}.dmg"
   name "Mail Archiver X"
