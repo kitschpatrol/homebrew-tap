@@ -9,6 +9,8 @@ export default cspellConfig({
 		'ecterm',
 		'emmmm',
 		'libdisclaim',
+		'photoscript',
+		'psutil',
 		'pyapp',
 		'rlkey',
 		'servicedir',
