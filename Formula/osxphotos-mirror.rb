@@ -39,6 +39,12 @@ class OsxphotosMirror < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/osxphotos --version")
+    # Importing osxphotos compiles an AppleScript (through photoscript), which aborts inside
+    # the `brew test` sandbox because the sandbox blocks the macOS services AppleScript needs.
+    # Check the installed version and that the compiled dependencies load instead.
+    python = libexec/"bin/python"
+    version_script = "import importlib.metadata as m; print(m.version('osxphotos'))"
+    assert_equal version.to_s, pipe_output(python, version_script, 0).chomp
+    pipe_output(python, "import AVFoundation, Photos, psutil, whenever, yaml", 0)
   end
 end
