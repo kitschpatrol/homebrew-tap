@@ -1,8 +1,8 @@
 class Sv < Formula
   desc "CLI for creating and maintaining Svelte applications"
   homepage "https://svelte.dev/docs/cli"
-  url "https://registry.npmjs.org/sv/-/sv-1.11.0.tgz"
-  sha256 "5197dad866f226e212f97dd48b25a52697852858df32ee79875e3ca83e70a5d9"
+  url "https://registry.npmjs.org/sv/-/sv-1.12.0.tgz"
+  sha256 "eab889fb60f92536dfadd3cddd2f2f4a76873684e4a6dd502f71efbd549ef967"
   license "MIT"
 
   depends_on "node"
