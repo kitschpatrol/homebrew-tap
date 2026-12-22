@@ -139,6 +139,9 @@
 	"formula/brewpub": {
 		"type": "first-party"
 	},
+	"formula/cardio": {
+		"type": "first-party"
+	},
 	"formula/chagent": {
 		"type": "first-party"
 	},
