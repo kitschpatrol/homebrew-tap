@@ -1,8 +1,8 @@
 class Cardio < Formula
   desc "TypeScript library and CLI tool for managing contacts on macOS"
   homepage "https://github.com/kitschpatrol/cardio"
-  url "https://registry.npmjs.org/@kitschpatrol/cardio/-/cardio-0.2.0.tgz"
-  sha256 "1ca413bc2020e1b971f0ef37d7b923a6714d8dfaba6b776c3f22a47211709d75"
+  url "https://registry.npmjs.org/@kitschpatrol/cardio/-/cardio-0.3.0.tgz"
+  sha256 "0fa976605f501a6d35a42e543ad81af431ba04d2c79399ff701009468cb458f6"
   license "MIT"
 
   depends_on arch: :arm64
