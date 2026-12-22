@@ -1,8 +1,8 @@
 class Chagent < Formula
   desc "Generate and update changelogs from Git history with Codex or Claude"
   homepage "https://github.com/kitschpatrol/chagent"
-  url "https://registry.npmjs.org/@kitschpatrol/chagent/-/chagent-0.10.0.tgz"
-  sha256 "6959691ec1b84ce186ceb988d13773113d660a8ee27961b6bafb10ad4ac37c51"
+  url "https://registry.npmjs.org/@kitschpatrol/chagent/-/chagent-0.11.0.tgz"
+  sha256 "20f12c8791a2a24db091cc1af33d61b03c2b540328407667ea15119a0717305b"
   license "MIT"
 
   depends_on "node"
