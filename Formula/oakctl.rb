@@ -1,8 +1,8 @@
 class Oakctl < Formula
   desc "Manage Luxonis OAK cameras"
   homepage "https://docs.luxonis.com/software-v3/oak-apps/oakctl"
-  url "https://oakctl-releases.luxonis.com/data/0.34.0/darwin_arm64/oakctl"
-  sha256 "173c4047ae8cb30f81744e0f1b112f80358c9758c5344aaacba4476d26389da0"
+  url "https://oakctl-releases.luxonis.com/data/0.34.2/darwin_arm64/oakctl"
+  sha256 "d6987cadee68a41af43c78123c01d5d9a566031d936ee00a2b9834e7ea2a113c"
 
   livecheck do
     url "https://oakctl-releases.luxonis.com/version"
