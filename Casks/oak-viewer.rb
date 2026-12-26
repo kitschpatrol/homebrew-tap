@@ -1,9 +1,9 @@
 cask "oak-viewer" do
   arch arm: "arm_64", intel: "x86_64"
 
-  version "4.5.1"
-  sha256 arm:   "c905d595d55c46323ee53128b6ec8615d52cd137e2632b63b23ef120bb3378fa",
-         intel: "f5c5822717b2e7e66f6acab764ec45418c63ae92b1c77788bc1bac2879a9f706"
+  version "4.7.1"
+  sha256 arm:   "481a1bb74607bc11a3a924c8fdbf04e89d82834b6a3e11f789ad4022d6836bad",
+         intel: "d30d54c0e710a70b34565a8eaf29c826e776850c18087a382c18e5d14ef9e78c"
 
   url "https://oak-viewer-releases.luxonis.com/data/#{version}/macos_#{arch}/Viewer.dmg"
   name "OAK Viewer"
