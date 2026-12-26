@@ -16,14 +16,6 @@ cask "mail-archiver-x" do
 
   suite "Mail Archiver X Installer.app/Contents/Helpers", target: "Mail Archiver X"
 
-  postflight_steps do
-    unless_path_exists "~/Documents/Mail Archiver X/Standard Template.html" do
-      mkdir_p "~/Documents/Mail Archiver X"
-      copy "Mail Archiver X Installer.app/Contents/Resources/Standard Template.html",
-           "~/Documents/Mail Archiver X/Standard Template.html"
-    end
-  end
-
   uninstall launchctl: "com.mothsoftware.mailarchiverx-helper.launchd",
             quit:      [
               "com.mothsoftware.mailarchiverx",
