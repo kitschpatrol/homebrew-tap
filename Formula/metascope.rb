@@ -1,8 +1,8 @@
 class Metascope < Formula
   desc "Easily extract metadata from all kinds of software repositories"
   homepage "https://github.com/kitschpatrol/metascope"
-  url "https://registry.npmjs.org/metascope/-/metascope-0.14.0.tgz"
-  sha256 "5645f5b82905b84635cb87c76873277e974c9ab524ca9f75b0e3a50038b2b59c"
+  url "https://registry.npmjs.org/metascope/-/metascope-0.15.0.tgz"
+  sha256 "7f766cf5a1f023fc15575cf3d3765d19802e7774bd39451447bed2351ddb65c8"
   license "MIT"
 
   depends_on "node"
