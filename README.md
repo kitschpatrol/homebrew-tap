@@ -159,7 +159,7 @@ For help, see `brew help`, `man brew` or check [Homebrew's documentation](https:
 
 It might be nice to submit some of these upstream, but these packages are primarily maintained for my own use and may not meet [Homebrew's eligibility requirements](https://docs.brew.sh/Acceptable-Casks) for inclusion in the official tap repository.
 
-Anyone (particularly the original application developer) is welcome to grab anything from this repo and try to shephard it into [`homebrew/cask`](https://github.com/Homebrew/homebrew-cask), but I just don't have the time at the moment. Anything that makes it in upstream will be marked as migrated in this tap.
+Anyone (particularly the original application developer) is welcome to grab anything from this repo and try to shepherd it into [`homebrew/cask`](https://github.com/Homebrew/homebrew-cask), but I just don't have the time at the moment. Anything that makes it in upstream will be marked as migrated in this tap.
 
 ### Repository structure
 
