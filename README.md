@@ -23,7 +23,7 @@
 
 ## Overview
 
-This is a collection of <!-- package-count -->60<!-- /package-count --> [Homebrew](https://brew.sh/) package definitions.
+This is a collection of <!-- package-count -->61<!-- /package-count --> [Homebrew](https://brew.sh/) package definitions.
 
 I maintain this tap for situations where:
 
@@ -123,6 +123,7 @@ For help, see `brew help`, `man brew` or check [Homebrew's documentation](https:
 | [Itson](https://github.com/kitschpatrol/itson)                       | Configuration-driven management of long-running interactive applications<br>(Also on [npm](https://www.npmjs.com/package/itson))             | [itson](Formula/itson.rb)                       | First Party |
 | [MDAT](https://github.com/kitschpatrol/mdat)                         | Turn comments into content in Markdown files<br>(Also on [npm](https://www.npmjs.com/package/mdat))                                          | [mdat](Formula/mdat.rb)                         | First Party |
 | [Metascope](https://github.com/kitschpatrol/metascope)               | Easily extract metadata from all kinds of software repositories<br>(Also on [npm](https://www.npmjs.com/package/metascope))                  | [metascope](Formula/metascope.rb)               | First Party |
+| [MTOW](https://github.com/kitschpatrol/mtow)                         | Make sure your build is within platform limits before deployment<br>(Also on [npm](https://www.npmjs.com/package/@kitschpatrol/mtow))        | [mtow](Formula/mtow.rb)                         | First Party |
 | [oakctl](https://docs.luxonis.com/software-v3/oak-apps/oakctl)       | Manage Luxonis OAK cameras                                                                                                                   | [oakctl](Formula/oakctl.rb)                     | Third Party |
 | [OSXPhotos](https://github.com/RhetTbull/osxphotos)                  | Export photos from Apple Photos app and query the Photos database                                                                            | [osxphotos-mirror](Formula/osxphotos-mirror.rb) | Mirror      |
 | [Pixex](https://github.com/kitschpatrol/pixex)                       | Pixelmator Export<br>(Also on [npm](https://www.npmjs.com/package/pixex))                                                                    | [pixex](Formula/pixex.rb)                       | First Party |

@@ -163,6 +163,10 @@
 	"formula/metascope": {
 		"type": "first-party"
 	},
+	"formula/mtow": {
+		"type": "first-party",
+		"displayName": "MTOW"
+	},
 	"formula/oakctl": {
 		"type": "third-party",
 		"displayName": "oakctl"

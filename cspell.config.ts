@@ -9,6 +9,7 @@ export default cspellConfig({
 		'ecterm',
 		'emmmm',
 		'libdisclaim',
+		'mtow',
 		'photoscript',
 		'psutil',
 		'pyapp',
