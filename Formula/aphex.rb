@@ -8,7 +8,6 @@ class Aphex < Formula
   depends_on arch: :arm64
   depends_on "dssim"
   depends_on "ffmpeg"
-  depends_on "guetzli"
   depends_on "imagemagick"
   depends_on "libavif"
   depends_on :macos
