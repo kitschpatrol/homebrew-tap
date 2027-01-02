@@ -1,8 +1,8 @@
 class Itson < Formula
   desc "Configuration-driven management of long-running interactive applications"
   homepage "https://github.com/kitschpatrol/itson"
-  url "https://registry.npmjs.org/itson/-/itson-0.7.9.tgz"
-  sha256 "abd110ce9f0076a288f207c916373c66146a7593e1b212919cdbdbbd8b88c46a"
+  url "https://registry.npmjs.org/itson/-/itson-0.7.10.tgz"
+  sha256 "19f5b2e84327fc0cea8e899f95cda751ceec42951769ee4098990a4ba51cfc6a"
   license "MIT"
 
   depends_on "node"
