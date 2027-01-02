@@ -1,8 +1,8 @@
 class Snip < Formula
   desc "Snippet management"
   homepage "https://github.com/kitschpatrol/snip"
-  url "https://registry.npmjs.org/@kitschpatrol/snip/-/snip-0.0.18.tgz"
-  sha256 "9c13c2aa6723c36ddc0055fdcb9edab4142694aa0c38b1424be25aeb7d926f21"
+  url "https://registry.npmjs.org/@kitschpatrol/snip/-/snip-0.0.19.tgz"
+  sha256 "62ff77f06d404cc53754cb96942f16ce3e0d98e5afef86e01c8a709408aff69a"
   license "MIT"
 
   depends_on "node"
