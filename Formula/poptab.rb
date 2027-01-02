@@ -1,8 +1,8 @@
 class Poptab < Formula
   desc "Clean up specific browser tabs"
   homepage "https://github.com/kitschpatrol/poptab"
-  url "https://registry.npmjs.org/poptab/-/poptab-1.2.4.tgz"
-  sha256 "a41c28a3db3bf27e9db4539f45bdce971105febe475d6b165abf8c7d4f3fc415"
+  url "https://registry.npmjs.org/poptab/-/poptab-1.2.5.tgz"
+  sha256 "69d0b36812eb779ba90ebe2639e6b30bc936eb2d814ab8349c176f51ee163f2f"
   license "MIT"
 
   depends_on "node"
