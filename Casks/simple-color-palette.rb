@@ -2,8 +2,8 @@ cask "simple-color-palette" do
   # The app is only published as a Dropbox link on the homepage,
   # "updated once a year", so livecheck extracts the version and URL
   # components from there together to keep them from drifting apart.
-  version "1.4.0,1794507830,ncj0f7zrozh6v5a5arp7d,dzajyc5h070k71xyxa5o36ae3"
-  sha256 "fd283722a30600bbea6bb362107d0c3fe70bdf9f5773f503205e11b601acb2a9"
+  version "1.5.0,1798736726,udasxk6qltbhlrdy5o1eg,1epsn12ytm03pvkfmrs2xkytj"
+  sha256 "9ede112120fe28e16313d461f196a2cece64935c1222139d2452ab5d9388a560"
 
   url "https://www.dropbox.com/scl/fi/#{version.csv.third}/Simple-Color-Palette-#{version.csv.first}-#{version.csv.second}.zip?rlkey=#{version.csv.fourth}&raw=1"
   name "Simple Color Palette"
