@@ -1,8 +1,8 @@
 class Yanki < Formula
   desc "Turn Markdown into Anki flashcards"
   homepage "https://github.com/kitschpatrol/yanki"
-  url "https://registry.npmjs.org/yanki/-/yanki-3.3.2.tgz"
-  sha256 "427c57b1ef2ee076b0048d0fe07be7548186eece223aad4a0575d5497bc9961b"
+  url "https://registry.npmjs.org/yanki/-/yanki-3.3.3.tgz"
+  sha256 "e6a7da559652bb74045f97317fadc13f348f6a56cde9f644cc6b94d915b33375"
   license "MIT"
 
   depends_on "node"
