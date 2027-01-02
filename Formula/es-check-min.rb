@@ -1,8 +1,8 @@
 class EsCheckMin < Formula
   desc "Find the minimum compatible ECMAScript version of a JavaScript file"
   homepage "https://github.com/kitschpatrol/es-check-min"
-  url "https://registry.npmjs.org/es-check-min/-/es-check-min-1.0.15.tgz"
-  sha256 "dc76c40a63e567de419fe2994fb8c6e5a0e7cb2ec9d7ede572ecad656aaf02de"
+  url "https://registry.npmjs.org/es-check-min/-/es-check-min-1.0.16.tgz"
+  sha256 "32208ee8bcf75112278304b584a40df3625c62411959a9cc34a93fb29e914575"
   license "MIT"
 
   depends_on "node"
