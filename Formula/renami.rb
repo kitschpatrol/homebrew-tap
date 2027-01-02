@@ -1,8 +1,8 @@
 class Renami < Formula
   desc "Config-driven and content-aware automatic filename management"
   homepage "https://github.com/kitschpatrol/renami"
-  url "https://registry.npmjs.org/@kitschpatrol/renami/-/renami-0.3.5.tgz"
-  sha256 "5d69ddff0a3ae3c13b0402716358df7c78bccc7b1249058b67211503f36a8922"
+  url "https://registry.npmjs.org/@kitschpatrol/renami/-/renami-0.3.6.tgz"
+  sha256 "eef50ff9bb512ab54b71caf5d3c3b3dd4926a3678ac1623f61a196b59a38d0fc"
   license "MIT"
 
   depends_on "node"
